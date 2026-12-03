@@ -40,7 +40,6 @@ A. R. Dodke, K. Wani, S. Korade and M. Kumari, "AI-Powered Multi-Agent Voice Int
 
 ## 🏆 Highlights
 
-- First place, Present Xtech 2K26 hackathon (SPARKTECH 2k26, APCOER)
 - CGPA 9.28/10, First Class with Distinction
 - Completed CodeRed courses in SQL Injection and Android Bug Bounty Hunting
 - Currently learning cybersecurity, cryptography and cloud deployment
